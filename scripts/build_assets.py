@@ -137,9 +137,9 @@ CARDS = [
          ["Python", "AST", "FastAPI", "React", "Ollama"], "#a78bfa", "#ec4899",
          "runs on a 6 GB GPU · codeimpact-b71u.onrender.com"),
     card("ai-testing", "AI Testing Agent", "TEST AUTOMATION · SAAS",
-         "Connects to a GitHub repo, discovers its routes, generates E2E tests with AI and runs them in cloud browsers with replay.",
-         ["Next.js", "TypeScript", "Drizzle", "Inngest", "Stripe"], "#f472b6", "#8b5cf6",
-         "DOM snapshots · session replay · failure diagnostics"),
+         "Connects to a GitHub repo, writes and reviews unit tests with an LLM, then opens a pull request with the result.",
+         ["Next.js", "TypeScript", "Drizzle", "Inngest", "Clerk"], "#f472b6", "#8b5cf6",
+         "durable workflow · single-commit PRs · Gemini, Ollama or Claude"),
 ]
 
 OUT.mkdir(parents=True, exist_ok=True)
